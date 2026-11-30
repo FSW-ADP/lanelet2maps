@@ -1,0 +1,417 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<osm version='0.6' upload='false' generator='JOSM'>
+  <node id='-26141' action='modify' lat='34.34469742485' lon='162.05103973469' />
+  <node id='-26164' action='modify' lat='34.34473099971' lon='162.05100869636' />
+  <node id='-26165' action='modify' lat='34.34471976117' lon='162.05101384665' />
+  <node id='-26166' action='modify' lat='34.34459776954' lon='162.05103145356' />
+  <node id='-26213' action='modify' lat='34.34458057951' lon='162.05099135295' />
+  <node id='-26245' action='modify' lat='34.34460717854' lon='162.05099183419' />
+  <node id='-26301' action='modify' lat='34.34462018283' lon='162.05103282073' />
+  <node id='1000' action='modify' version='1' lat='34.34471755908' lon='162.05103969186' />
+  <node id='1001' action='modify' version='1' lat='34.34473490671' lon='162.05103722690' />
+  <node id='1002' action='modify' version='1' lat='34.34476077525' lon='162.05101668703' />
+  <node id='1003' version='1' lat='34.34476708541' lon='162.05092889856' />
+  <node id='1004' version='1' lat='34.34471277618' lon='162.05088302391' />
+  <node id='1005' version='1' lat='34.34463354491' lon='162.05088496854' />
+  <node id='1006' version='1' lat='34.34450625590' lon='162.05095577624' />
+  <node id='1007' action='modify' version='1' lat='34.34452067688' lon='162.05102589695' />
+  <node id='1008' version='1' lat='34.34452386605' lon='162.05090464734' />
+  <node id='1009' version='1' lat='34.34451166005' lon='162.05092537885' />
+  <node id='1010' action='modify' version='1' lat='34.34450990407' lon='162.05100609320' />
+  <node id='1011' action='modify' version='1' lat='34.34453823774' lon='162.05104038847' />
+  <node id='1012' version='1' lat='34.34471375922' lon='162.05091375017' />
+  <node id='1013' version='1' lat='34.34456250676' lon='162.05091759866' />
+  <node id='1014' version='1' lat='34.34452895023' lon='162.05095570883' />
+  <node id='1015' action='modify' version='1' lat='34.34456038382' lon='162.05102051130' />
+  <node id='1016' version='1' lat='34.34474588394' lon='162.05095333624' />
+  <node id='1017' version='1' lat='34.34463376860' lon='162.05091429938' />
+  <node id='1018' version='1' lat='34.34460391132' lon='162.05095261807' />
+  <node id='1019' action='modify' version='1' lat='34.34461046908' lon='162.05100094977' />
+  <node id='1020' action='modify' version='1' lat='34.34452763057' lon='162.05103356303' />
+  <node id='1021' action='delete' version='1' lat='34.34476644669' lon='162.05099943768' />
+  <node id='1022' action='modify' version='1' lat='34.34472645711' lon='162.05103950127' />
+  <node id='1023' version='1' lat='34.34476966465' lon='162.05094112623' />
+  <node id='1024' version='1' lat='34.34454883927' lon='162.05088863885' />
+  <node id='1025' action='delete' version='1' lat='34.34472727737' lon='162.05101903101' />
+  <node id='1026' version='1' lat='34.34474841072' lon='162.05089659234' />
+  <node id='1027' action='modify' version='1' lat='34.34462874022' lon='162.05101724786' />
+  <node id='1028' action='delete' version='1' lat='34.34450740314' lon='162.05099536154' />
+  <node id='1029' action='modify' version='1' lat='34.34454903799' lon='162.05104282434' />
+  <node id='1030' action='delete' version='1' lat='34.34460464129' lon='162.05104226289' />
+  <node id='1031' action='modify' version='1' lat='34.34462249369' lon='162.05101464289' />
+  <node id='1032' version='1' lat='34.34453934981' lon='162.05092773019' />
+  <node id='1033' version='1' lat='34.34473646281' lon='162.05092366832' />
+  <node id='1034' version='1' lat='34.34458081685' lon='162.05093521649' />
+  <node id='1035' version='1' lat='34.34453094459' lon='162.05094062813' />
+  <node id='1036' action='modify' version='1' lat='34.34476988348' lon='162.05099122280' />
+  <node id='1037' version='1' lat='34.34455124961' lon='162.05092005604' />
+  <node id='1038' version='1' lat='34.34462039727' lon='162.05091990824' />
+  <node id='1039' action='modify' version='1' lat='34.34463555805' lon='162.05101759872' />
+  <node id='1040' action='modify' version='1' lat='34.34451417145' lon='162.05101629741' />
+  <node id='1041' action='modify' version='1' lat='34.34471431768' lon='162.05101488863' />
+  <node id='1042' action='modify' version='1' lat='34.34458407616' lon='162.05101979400' />
+  <node id='1043' version='1' lat='34.34474270748' lon='162.05093598168' />
+  <node id='1044' version='1' lat='34.34458261537' lon='162.05088625904' />
+  <node id='1045' version='1' lat='34.34475645258' lon='162.05090616773' />
+  <node id='1046' action='modify' version='1' lat='34.34455008450' lon='162.05101650328' />
+  <node id='1047' action='modify' version='1' lat='34.34460746508' lon='162.05103780804' />
+  <node id='1048' version='1' lat='34.34458241300' lon='162.05091671831' />
+  <node id='1049' version='1' lat='34.34456199555' lon='162.05088679351' />
+  <node id='1050' version='1' lat='34.34474561968' lon='162.05098821882' />
+  <node id='1051' version='1' lat='34.34476226811' lon='162.05091727557' />
+  <node id='1052' version='1' lat='34.34460531302' lon='162.05093740353' />
+  <node id='1053' version='1' lat='34.34459425367' lon='162.05090440889' />
+  <node id='1054' action='modify' version='1' lat='34.34456145185' lon='162.05104337588' />
+  <node id='1055' action='modify' version='1' lat='34.34474130292' lon='162.05099831901' />
+  <node id='1056' action='modify' version='1' lat='34.34461511644' lon='162.05100847589' />
+  <node id='1057' action='modify' version='1' lat='34.34476758415' lon='162.05100235929' />
+  <node id='1058' version='1' lat='34.34472666648' lon='162.05091554637' />
+  <node id='1059' version='1' lat='34.34450791847' lon='162.05093784731' />
+  <node id='1060' version='1' lat='34.34451666538' lon='162.05091467318' />
+  <node id='1061' action='modify' version='1' lat='34.34450730045' lon='162.05099269701' />
+  <node id='1062' version='1' lat='34.34458776656' lon='162.05091478064' />
+  <node id='1063' version='1' lat='34.34453227594' lon='162.05089674177' />
+  <node id='1064' version='1' lat='34.34472585890' lon='162.05088467471' />
+  <node id='1065' action='modify' version='1' lat='34.34453717021' lon='162.05100123413' />
+  <node id='1066' version='1' lat='34.34460161080' lon='162.05089737594' />
+  <node id='1067' version='1' lat='34.34462021327' lon='162.05088695854' />
+  <node id='1068' version='1' lat='34.34461109833' lon='162.05092761330' />
+  <node id='1069' action='delete' version='1' lat='34.34458201933' lon='162.05100167342' />
+  <node id='1070' action='modify' version='1' lat='34.34454365487' lon='162.05100982908' />
+  <node id='1071' action='delete' version='1' lat='34.34473500910' lon='162.05101356143' />
+  <node id='1072' action='delete' version='1' lat='34.34476569340' lon='162.05101436892' />
+  <node id='1073' action='delete' version='1' lat='34.34462568755' lon='162.05105199282' />
+  <node id='1074' version='1' lat='34.34473820888' lon='162.05088911898' />
+  <node id='1075' version='1' lat='34.34477054386' lon='162.05095445056' />
+  <node id='1076' action='modify' version='1' lat='34.34474833627' lon='162.05102908686' />
+  <node id='1077' action='delete' version='1' lat='34.34461542398' lon='162.05104894263' />
+  <node id='1078' action='modify' version='1' lat='34.34463677890' lon='162.05104162769' />
+  <node id='1079' action='modify' version='1' lat='34.34458592646' lon='162.05104312455' />
+  <node id='1080' action='modify' version='1' lat='34.34458341156' lon='162.05100610088' />
+  <node id='1081' action='modify' version='1' lat='34.34461953895' lon='162.05104186481' />
+  <node id='1082' action='modify' version='1' lat='34.34458908208' lon='162.05101872923' />
+  <node id='1083' version='1' lat='34.34457955971' lon='162.05095249723' />
+  <node id='1084' version='1' lat='34.34458386846' lon='162.05092425658' />
+  <node id='1085' action='modify' version='1' lat='34.34453277793' lon='162.05099214656' />
+  <node id='1086' version='1' lat='34.34461097605' lon='162.05089024080' />
+  <way id='1087' version='1'>
+    <nd ref='1049' />
+    <nd ref='1024' />
+    <nd ref='1063' />
+    <nd ref='1008' />
+    <nd ref='1060' />
+    <nd ref='1009' />
+    <nd ref='1059' />
+    <nd ref='1006' />
+  </way>
+  <way id='1088' action='modify' version='1'>
+    <nd ref='1012' />
+    <nd ref='1017' />
+    <tag k='target_location' v='Goal E' />
+  </way>
+  <way id='1089' version='1'>
+    <nd ref='1054' />
+    <nd ref='1079' />
+  </way>
+  <way id='1090' version='1'>
+    <nd ref='1019' />
+    <nd ref='1056' />
+    <nd ref='1031' />
+    <nd ref='1027' />
+    <nd ref='1039' />
+  </way>
+  <way id='1091' version='1'>
+    <nd ref='1017' />
+    <nd ref='1048' />
+  </way>
+  <way id='1092' version='1'>
+    <nd ref='1006' />
+    <nd ref='1061' />
+  </way>
+  <way id='1093' version='1'>
+    <nd ref='1005' />
+    <nd ref='1044' />
+  </way>
+  <way id='1094' version='1'>
+    <nd ref='1039' />
+    <nd ref='1041' />
+  </way>
+  <way id='1095' action='modify' version='1'>
+    <nd ref='1018' />
+    <nd ref='-26245' />
+    <nd ref='1019' />
+  </way>
+  <way id='1096' action='modify' version='1'>
+    <nd ref='1078' />
+    <nd ref='-26141' />
+    <nd ref='1000' />
+  </way>
+  <way id='1097' action='modify' version='1'>
+    <nd ref='1083' />
+    <nd ref='-26213' />
+    <nd ref='1080' />
+  </way>
+  <way id='1098' action='modify' version='1'>
+    <nd ref='1061' />
+    <nd ref='1010' />
+    <nd ref='1040' />
+    <nd ref='1007' />
+    <nd ref='1020' />
+    <nd ref='1011' />
+    <nd ref='1029' />
+    <nd ref='1054' />
+  </way>
+  <way id='1099' version='1'>
+    <nd ref='1016' />
+    <nd ref='1043' />
+    <nd ref='1033' />
+    <nd ref='1058' />
+    <nd ref='1012' />
+  </way>
+  <way id='1100' version='1'>
+    <nd ref='1079' />
+    <nd ref='1078' />
+  </way>
+  <way id='1101' version='1'>
+    <nd ref='1004' />
+    <nd ref='1005' />
+  </way>
+  <way id='1102' version='1'>
+    <nd ref='1042' />
+    <nd ref='1039' />
+  </way>
+  <way id='1103' version='1'>
+    <nd ref='1048' />
+    <nd ref='1013' />
+  </way>
+  <way id='1104' version='1'>
+    <nd ref='1050' />
+    <nd ref='1016' />
+  </way>
+  <way id='1105' version='1'>
+    <nd ref='1005' />
+    <nd ref='1067' />
+    <nd ref='1086' />
+    <nd ref='1066' />
+    <nd ref='1053' />
+    <nd ref='1062' />
+    <nd ref='1084' />
+    <nd ref='1034' />
+    <nd ref='1083' />
+  </way>
+  <way id='1106' action='modify' version='1'>
+    <nd ref='1041' />
+    <nd ref='-26165' />
+    <nd ref='-26164' />
+    <nd ref='1055' />
+    <nd ref='1050' />
+  </way>
+  <way id='1107' version='1'>
+    <nd ref='1015' />
+    <nd ref='1042' />
+  </way>
+  <way id='1108' version='1'>
+    <nd ref='1013' />
+    <nd ref='1037' />
+    <nd ref='1032' />
+    <nd ref='1035' />
+    <nd ref='1014' />
+  </way>
+  <way id='1109' action='modify' version='1'>
+    <nd ref='1036' />
+    <nd ref='1075' />
+  </way>
+  <way id='1110' action='modify' version='1'>
+    <nd ref='1000' />
+    <nd ref='1022' />
+    <nd ref='1001' />
+    <nd ref='1076' />
+    <nd ref='1002' />
+    <nd ref='1057' />
+    <nd ref='1036' />
+  </way>
+  <way id='1111' version='1'>
+    <nd ref='1017' />
+    <nd ref='1038' />
+    <nd ref='1068' />
+    <nd ref='1052' />
+    <nd ref='1018' />
+  </way>
+  <way id='1112' version='1'>
+    <nd ref='1075' />
+    <nd ref='1023' />
+    <nd ref='1003' />
+    <nd ref='1051' />
+    <nd ref='1045' />
+    <nd ref='1026' />
+    <nd ref='1074' />
+    <nd ref='1064' />
+    <nd ref='1004' />
+  </way>
+  <way id='1113' version='1'>
+    <nd ref='1085' />
+    <nd ref='1065' />
+    <nd ref='1070' />
+    <nd ref='1046' />
+    <nd ref='1015' />
+  </way>
+  <way id='1114' version='1'>
+    <nd ref='1044' />
+    <nd ref='1049' />
+  </way>
+  <way id='1115' version='1'>
+    <nd ref='1014' />
+    <nd ref='1085' />
+  </way>
+  <way id='1116' action='modify' version='1'>
+    <nd ref='1080' />
+    <nd ref='1082' />
+    <nd ref='-26166' />
+    <nd ref='1047' />
+    <nd ref='1081' />
+    <nd ref='1078' />
+  </way>
+  <relation id='1117' action='modify' version='1'>
+    <member type='way' ref='1092' role='right' />
+    <member type='way' ref='1115' role='left' />
+    <tag k='location' v='urban' />
+    <tag k='one_way' v='yes' />
+    <tag k='region' v='de' />
+    <tag k='subtype' v='road' />
+    <tag k='target_location' v='Goal C' />
+    <tag k='type' v='lanelet' />
+  </relation>
+  <relation id='1118' version='1'>
+    <member type='way' ref='1103' role='left' />
+    <member type='way' ref='1114' role='right' />
+    <tag k='location' v='urban' />
+    <tag k='one_way' v='yes' />
+    <tag k='region' v='de' />
+    <tag k='subtype' v='road' />
+    <tag k='type' v='lanelet' />
+  </relation>
+  <relation id='1119' version='1'>
+    <member type='way' ref='1104' role='left' />
+    <member type='way' ref='1109' role='right' />
+    <tag k='location' v='urban' />
+    <tag k='one_way' v='yes' />
+    <tag k='region' v='de' />
+    <tag k='subtype' v='road' />
+    <tag k='type' v='lanelet' />
+  </relation>
+  <relation id='1120' version='1'>
+    <member type='way' ref='1090' role='left' />
+    <member type='way' ref='1116' role='right' />
+    <tag k='location' v='urban' />
+    <tag k='no_stop' v='2' />
+    <tag k='one_way' v='yes' />
+    <tag k='region' v='de' />
+    <tag k='subtype' v='road' />
+    <tag k='type' v='lanelet' />
+  </relation>
+  <relation id='1121' action='modify' version='1'>
+    <member type='way' ref='1098' role='right' />
+    <member type='way' ref='1113' role='left' />
+    <tag k='location' v='urban' />
+    <tag k='one_way' v='yes' />
+    <tag k='region' v='de' />
+    <tag k='subtype' v='road' />
+    <tag k='type' v='lanelet' />
+  </relation>
+  <relation id='1122' version='1'>
+    <member type='way' ref='1107' role='left' />
+    <member type='way' ref='1089' role='right' />
+    <tag k='location' v='urban' />
+    <tag k='one_way' v='yes' />
+    <tag k='region' v='de' />
+    <tag k='subtype' v='road' />
+    <tag k='type' v='lanelet' />
+  </relation>
+  <relation id='1123' action='modify' version='1'>
+    <member type='way' ref='1094' role='left' />
+    <member type='way' ref='1096' role='right' />
+    <tag k='location' v='urban' />
+    <tag k='one_way' v='yes' />
+    <tag k='region' v='de' />
+    <tag k='subtype' v='road' />
+    <tag k='target_location' v='Goal D' />
+    <tag k='type' v='lanelet' />
+  </relation>
+  <relation id='1124' version='1'>
+    <member type='way' ref='1111' role='left' />
+    <member type='way' ref='1105' role='right' />
+    <tag k='location' v='urban' />
+    <tag k='no_stop' v='1' />
+    <tag k='one_way' v='yes' />
+    <tag k='region' v='de' />
+    <tag k='subtype' v='road' />
+    <tag k='type' v='lanelet' />
+  </relation>
+  <relation id='1125' action='modify' version='1'>
+    <member type='way' ref='1095' role='left' />
+    <member type='way' ref='1097' role='right' />
+    <tag k='location' v='urban' />
+    <tag k='one_way' v='yes' />
+    <tag k='region' v='de' />
+    <tag k='subtype' v='road' />
+    <tag k='target_location' v='Goal B' />
+    <tag k='type' v='lanelet' />
+  </relation>
+  <relation id='1126' version='1'>
+    <member type='way' ref='1106' role='left' />
+    <member type='way' ref='1110' role='right' />
+    <tag k='location' v='urban' />
+    <tag k='one_way' v='yes' />
+    <tag k='region' v='de' />
+    <tag k='subtype' v='road' />
+    <tag k='type' v='lanelet' />
+  </relation>
+  <relation id='1127' version='1'>
+    <member type='way' ref='1099' role='left' />
+    <member type='way' ref='1112' role='right' />
+    <tag k='location' v='urban' />
+    <tag k='one_way' v='yes' />
+    <tag k='region' v='de' />
+    <tag k='subtype' v='road' />
+    <tag k='type' v='lanelet' />
+  </relation>
+  <relation id='1128' action='modify' version='1'>
+    <member type='way' ref='1088' role='left' />
+    <member type='way' ref='1101' role='right' />
+    <tag k='location' v='urban' />
+    <tag k='one_way' v='yes' />
+    <tag k='region' v='de' />
+    <tag k='subtype' v='road' />
+    <tag k='target_location' v='Goal A' />
+    <tag k='type' v='lanelet' />
+  </relation>
+  <relation id='1129' version='1'>
+    <member type='way' ref='1091' role='left' />
+    <member type='way' ref='1093' role='right' />
+    <tag k='location' v='urban' />
+    <tag k='no_stop' v='1' />
+    <tag k='one_way' v='yes' />
+    <tag k='region' v='de' />
+    <tag k='subtype' v='road' />
+    <tag k='type' v='lanelet' />
+  </relation>
+  <relation id='1130' version='1'>
+    <member type='way' ref='1102' role='left' />
+    <member type='way' ref='1100' role='right' />
+    <tag k='location' v='urban' />
+    <tag k='no_stop' v='2' />
+    <tag k='one_way' v='yes' />
+    <tag k='region' v='de' />
+    <tag k='subtype' v='road' />
+    <tag k='type' v='lanelet' />
+  </relation>
+  <relation id='1131' version='1'>
+    <member type='way' ref='1108' role='left' />
+    <member type='way' ref='1087' role='right' />
+    <tag k='location' v='urban' />
+    <tag k='one_way' v='yes' />
+    <tag k='region' v='de' />
+    <tag k='subtype' v='road' />
+    <tag k='type' v='lanelet' />
+  </relation>
+</osm>
